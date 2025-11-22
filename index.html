@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brooklyn's premier general contractors specializing in kitchen renovations, bathroom remodels, and full home transformations. Serving NYC since 2005.">
+    <title>MyHome Renovation Experts | General Contractors Brooklyn NY</title>
+    <style>
+        :root {
+            --primary: #000000;  /* Black */
+            --secondary: #ffffff; /* White */
+            --accent: #cf6f4c;   /* Orange */
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            margin: 0;
+            padding: 0;
+            background-color: var(--secondary);
+        }
+        header {
+            background: var(--secondary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-bottom: 1px solid #eee;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        .logo span {
+            color: var(--accent);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1600607688969-a5bfcd646154?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--secondary);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--secondary);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #e05d00;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255,107,0,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--secondary);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--accent);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        .contact-block {
+            background: var(--light-gray);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--secondary);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">My<span>Home</span> Experts</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Premium Home Renovations in Brooklyn</h2>
+            <p>Transforming homes with quality craftsmanship and exceptional service since 2005</p>
+            <a href="tel:2126662888" class="btn">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Bathroom Remodel Manhattan NY: Transform Your Bathroom with Expert Renovation</h1>
+
+<p>Updating your bathroom can significantly enhance the comfort, functionality, and value of your home. If you are planning a renovation, hiring experienced professionals for a <a href="https://www.myhomeus.com/services/bathroom-renovation/" target="_blank"><strong>bathroom remodel manhattan ny</strong></a> is essential. MyHome US specializes in bathroom remodeling services throughout Manhattan, offering custom designs, high-quality materials, and professional project management. Their team ensures that every project is completed efficiently, on schedule, and with meticulous attention to detail, delivering a bathroom that combines style, functionality, and lasting durability.</p>
+ <img src="https://www.myhomeus.com/wp-content/uploads/2020/01/11-West-104th-Street_2B_Kitchen4.jpg.webp" alt="Home renovation project" class="about-img">
+         <h2>Why Bathroom Renovation Matters</h2>
+
+<p>The bathroom is one of the most frequently used spaces in a home, making both aesthetics and functionality critical. A well-planned bathroom renovation can improve the layout, update fixtures, increase storage, and create a relaxing environment. Additionally, a modern, attractive bathroom can significantly boost the resale value of your property. Choosing a professional bathroom remodel in Manhattan NY ensures your project is executed flawlessly, avoiding common pitfalls and maximizing investment value.</p>
+
+<h2>Benefits of Hiring Professional Bathroom Remodelers</h2>
+
+<p>Bathroom renovations involve multiple components such as plumbing, electrical work, tiling, and cabinetry. Engaging professional remodelers provides several key advantages:</p>
+
+<ul>
+  <li><strong>Expert Design:</strong> Professionals create layouts that optimize space, improve workflow, and reflect your style preferences.</li>
+  <li><strong>High-Quality Materials:</strong> Access to durable fixtures, tiles, vanities, and countertops ensures a long-lasting renovation.</li>
+  <li><strong>Efficient Project Management:</strong> Professionals manage all aspects of the remodel, from planning to installation.</li>
+  <li><strong>Compliance with Codes:</strong> Contractors ensure that all plumbing, electrical, and structural work meets local building regulations.</li>
+  <li><strong>Time and Cost Savings:</strong> Experienced remodelers prevent costly mistakes and complete projects within budget and on time.</li>
+</ul>
+
+<h2>Services Offered by MyHome US for Bathroom Renovation</h2>
+
+<p>MyHome US provides a full range of services for bathroom remodels in Manhattan NY. Their offerings include:</p>
+
+<h3>Custom Bathroom Design</h3>
+<p>Every remodel begins with a personalized design that reflects your needs, lifestyle, and aesthetic preferences. MyHome US collaborates with clients to plan layouts, select materials, and choose fixtures that create a cohesive, functional, and stylish bathroom.</p>
+
+<h3>Shower and Bathtub Installation</h3>
+<p>Whether you want a modern walk-in shower, a freestanding bathtub, or a combination, MyHome US installs high-quality units with precision. They ensure proper waterproofing, drainage, and compliance with building standards for long-term durability.</p>
+
+<h3>Vanity and Cabinetry Solutions</h3>
+<p>Custom vanities and storage solutions are critical for organization and functionality. MyHome US offers cabinetry options that maximize space while maintaining style, including floating vanities, built-in shelves, and innovative storage systems.</p>
+
+<h3>Flooring and Wall Treatments</h3>
+<p>Bathroom flooring and walls must be both durable and water-resistant. MyHome US recommends premium tiles, stone, and waterproof materials to create a visually appealing, easy-to-maintain space.</p>
+
+<h3>Lighting and Fixtures</h3>
+<p>Proper lighting enhances both functionality and ambiance. The team at MyHome US selects lighting solutions, faucets, showerheads, and other fixtures that complement the design while ensuring practical usability.</p>
+
+<h3>Plumbing and Electrical Work</h3>
+<p>Bathroom remodels often require updating plumbing and electrical systems. MyHome US ensures that all installations are performed correctly, safely, and in compliance with New York building codes.</p>
+
+<h2>Planning Your Manhattan Bathroom Remodel</h2>
+
+<p>Effective planning is critical for a successful bathroom renovation. Consider the following steps:</p>
+
+<ul>
+  <li><strong>Determine Your Needs:</strong> Identify what you want to achieve, whether it’s more storage, modern design, or improved functionality.</li>
+  <li><strong>Set a Budget:</strong> Establish a budget that balances style, materials, and labor costs.</li>
+  <li><strong>Choose Materials Carefully:</strong> Select durable, water-resistant materials that suit your design and lifestyle.</li>
+  <li><strong>Plan the Layout:</strong> Optimize the placement of fixtures, vanities, and storage for maximum efficiency.</li>
+  <li><strong>Hire Experienced Contractors:</strong> Professionals like MyHome US ensure your renovation is executed flawlessly.</li>
+</ul>
+
+<h2>Common Challenges in Manhattan Bathroom Remodels</h2>
+
+<p>Renovating bathrooms in Manhattan presents unique challenges, including limited space, building codes, and logistical constraints. Experienced remodelers handle these challenges by creating efficient plans, coordinating deliveries, and obtaining the necessary permits, ensuring the renovation progresses smoothly with minimal disruption.</p>
+
+<h2>Modern Bathroom Renovation Trends</h2>
+
+<p>Current trends in Manhattan bathroom remodels focus on style, functionality, and luxury. Popular features include:</p>
+
+<ul>
+  <li>Walk-in showers with frameless glass doors</li>
+  <li>Freestanding bathtubs for a spa-like feel</li>
+  <li>Floating vanities and modern storage solutions</li>
+  <li>Smart mirrors, lighting, and fixtures</li>
+  <li>Eco-friendly materials and water-saving appliances</li>
+</ul>
+
+<p>MyHome US incorporates these trends into their renovation projects, creating bathrooms that are contemporary, functional, and visually stunning.</p>
+
+<h2>Conclusion</h2>
+
+<p>Investing in a professional <strong>bathroom remodel manhattan ny</strong> enhances your home’s value, comfort, and style. MyHome US provides comprehensive bathroom renovation services that include custom design, high-quality materials, plumbing and electrical work, and expert project management. Their dedicated team ensures that every project is completed with precision, efficiency, and attention to detail. By working with experienced professionals, you can transform your bathroom into a luxurious and functional space that meets all your needs and exceeds expectations.</p>
+             </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Kitchen Renovations</h3>
+                <p>Complete kitchen transformations including custom cabinetry, countertops, flooring, and premium appliance installation.</p>
+            </div>
+            <div class="service-card">
+                <h3>Bathroom Remodels</h3>
+                <p>Luxurious bathroom upgrades with high-end fixtures, custom tiling, and innovative storage solutions.</p>
+            </div>
+            <div class="service-card">
+                <h3>Full Home Renovations</h3>
+                <p>Comprehensive home transformations from structural changes to interior design and final finishes.</p>
+            </div>
+            <div class="service-card">
+                <h3>Home Additions</h3>
+                <p>Seamless expansions that blend perfectly with your existing home's architecture and style.</p>
+            </div>
+            <div class="service-card">
+                <h3>Commercial Buildouts</h3>
+                <p>Professional space conversions for retail stores, offices, and other commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <h3>Emergency Repairs</h3>
+                <p>24/7 service for urgent home repairs, water damage restoration, and structural issues.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem;">Ready to start your renovation project? Contact us today for a free consultation and estimate. Our team is standing by to answer your questions and help bring your vision to life.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> 212.666.2888</p>
+                <p><strong>Email:</strong> info@myhomeus.com</p>
+                <p><strong>Address:</strong> 353 W 48th St Ground Floor, New York, NY 10036, USA</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:2126662888" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.001579164287!2d-73.9889494!3d40.76199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258514b296393%3A0x95a9bd72906337d7!2sMyHome%20Renovation%20Experts!5e0!3m2!1sen!2s!4v1735370363204!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Family-owned general contractors serving Brooklyn since 2005. Committed to quality craftsmanship and complete customer satisfaction.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Brooklyn</p>
+                    <p>Manhattan</p>
+                    <p>Queens</p>
+                    <p>All NYC Boroughs</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>212.666.2888</p>
+                    <p>info@myhomeus.com</p>
+                    <p>353 W 48th St, NYC</p>
+                    <p>Licensed & Insured</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 MyHome Renovation Experts. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
